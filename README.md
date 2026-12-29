@@ -1,4 +1,4 @@
-# Nathan Moret
+# Nathan 
 
 Élève ingénieur en première année à **Centrale Lille**, élu DSI de la junior-entreprise [Centrale Lille Projets](https://www.centralelilleprojets.fr/) pour le mandat 2027-2028.
 
